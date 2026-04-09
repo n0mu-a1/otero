@@ -1,0 +1,5 @@
+{
+  "name": "Othello Master",
+  "description": "A polished, responsive Othello (Reversi) game with local multiplayer and smooth animations.",
+  "requestFramePermissions": []
+}
